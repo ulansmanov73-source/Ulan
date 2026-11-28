@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jumagul Beauty Salon — окрашивание, стрижки, укладки</title>
+<meta name="description" content="Jumagul Beauty Salon: сложное окрашивание, стрижки и укладки. Онлайн-запись через WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#fbf6ef;--paper:#fffdf9;--ink:#2b1d22;--muted:#82707a;
+  --wine:#4b1a36;--wine2:#6b2a4d;--rose:#c0627f;--gold:#b98f4a;--line:#e9dccd;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Jost",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--ivory);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,246,239,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:var(--serif);font-size:1.6rem;font-weight:700;color:var(--wine);letter-spacing:.5px;text-decoration:none}
+.logo i{color:var(--rose);font-style:normal}
+.nav-btn{background:var(--wine);color:#fff;border:0;border-radius:30px;padding:9px 20px;font:600 .88rem var(--sans);cursor:pointer}
+
+.hero{position:relative;overflow:hidden;background:linear-gradient(165deg,#3a1229 0%,var(--wine) 50%,var(--wine2) 100%);color:#fff;text-align:center;padding:84px 0 92px}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none}
+.b1{width:320px;height:320px;background:#c0627f;top:-80px;right:-90px}
+.b2{width:280px;height:280px;background:#b98f4a;bottom:-110px;left:-80px;opacity:.4}
+.hero .wrap{position:relative}
+.eyebrow{font-size:.78rem;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:500}
+.hero .eyebrow{color:#e5c98f;margin-bottom:18px}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(3.6rem,15vw,7.2rem);line-height:.95;letter-spacing:1px}
+.hero .tag{font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,4.5vw,1.9rem);color:#f3cfdb;margin:14px 0 18px}
+.hero p.lead{max-width:470px;margin:0 auto 30px;opacity:.85;font-weight:400}
+.btn{display:inline-block;background:var(--gold);color:#2b1d22;padding:15px 32px;border-radius:40px;text-decoration:none;font:600 1rem var(--sans);border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.28)}
+.btn.line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45);margin-left:8px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:36px}
+.pill{border:1px solid rgba(255,255,255,.25);border-radius:30px;padding:7px 16px;font-size:.84rem;opacity:.92}
+
+section{padding:72px 0}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,6vw,2.9rem);line-height:1.1;color:var(--wine);text-align:center;margin:8px 0 12px}
+.center{text-align:center}
+.sub{text-align:center;color:var(--muted);max-width:520px;margin:0 auto 42px}
+
+.menu{display:grid;gap:26px}
+@media(min-width:820px){.menu{grid-template-columns:repeat(3,1fr)}}
+.block{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:30px 26px 26px}
+.num{font-family:var(--serif);color:var(--rose);font-size:1rem;letter-spacing:2px;font-style:italic}
+.block h3{font-family:var(--serif);font-weight:700;font-size:1.75rem;color:var(--wine);line-height:1.1;margin:4px 0 8px}
+.block .d{color:var(--muted);font-size:.92rem;margin-bottom:16px}
+.item{display:flex;align-items:baseline;gap:8px;padding:9px 0}
+.item .n{flex:0 1 auto}
+.item .n small{display:block;color:var(--muted);font-size:.78rem}
+.item .dots{flex:1;border-bottom:1.5px dotted #d8c8b6;transform:translateY(-4px);min-width:12px}
+.item .p{white-space:nowrap;font-weight:600;color:var(--wine2)}
+.pick{margin-top:18px;width:100%;background:var(--wine);color:#fff;padding:13px;border-radius:14px;border:0;font:600 .95rem var(--sans);cursor:pointer;transition:background .2s}
+.pick:hover{background:var(--rose)}
+
+.shades-wrap{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.shades{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:700px){.shades{grid-template-columns:repeat(3,1fr)}}
+.sw{position:relative;border-radius:20px;height:170px;overflow:hidden;cursor:pointer;border:0;text-align:left;color:#fff;padding:16px;display:flex;align-items:flex-end;transition:transform .25s}
+.sw:hover{transform:translateY(-4px)}
+.sw::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.38),transparent 55%)}
+.sw span{position:relative;z-index:1;font-family:var(--serif);font-size:1.3rem;font-weight:700;line-height:1.1}
+.sw small{display:block;font:400 .72rem var(--sans);opacity:.9;margin-top:3px}
+.s1{background:linear-gradient(160deg,#f4e3b9,#d9b877)}
+.s2{background:linear-gradient(160deg,#d5d3cf,#9d9b99)}
+.s3{background:linear-gradient(160deg,#cf9a62,#8c5a2c)}
+.s4{background:linear-gradient(160deg,#c8714a,#8d3b22)}
+.s5{background:linear-gradient(160deg,#8e2e4e,#4b1a36)}
+.s6{background:linear-gradient(160deg,#6a4636,#2f1d16)}
+
+.steps{display:grid;gap:22px}
+@media(min-width:700px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{text-align:center}
+.step .o{width:54px;height:54px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;border:1.5px solid var(--gold);color:var(--wine);font-family:var(--serif);font-size:1.5rem;font-weight:700}
+.step b{display:block;font-family:var(--serif);font-size:1.3rem;color:var(--wine)}
+.step span{color:var(--muted);font-size:.92rem}
+
+.contact{position:relative;overflow:hidden;background:linear-gradient(160deg,#3a1229,var(--wine));color:#fff;border-radius:28px;padding:54px 24px;text-align:center}
+.contact h2{color:#fff}
+.contact .eyebrow{color:#e5c98f}
+.contact p{margin:6px 0;opacity:.9}
+.contact .btn{margin-top:22px}
+footer{text-align:center;color:var(--muted);font-size:.82rem;padding:30px 20px 90px}
+
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;display:flex;align-items:center;gap:8px;background:#25d366;color:#fff;border-radius:40px;padding:13px 20px;text-decoration:none;font:600 .95rem var(--sans);box-shadow:0 10px 26px rgba(0,0,0,.3)}
+
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<div class="bar"><div class="wrap">
+  <a class="logo" href="#top">Jumagul<i>.</i></a>
+  <button class="nav-btn" data-msg="Здравствуйте! Хочу записаться в Jumagul.">Записаться</button>
+</div></div>
+
+<header class="hero" id="top">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap">
+    <div class="eyebrow">Beauty Salon · Бишкек</div>
+    <h1>Jumagul</h1>
+    <div class="tag">волосы, которые хочется показывать</div>
+    <p class="lead">Сложное окрашивание, стрижки и укладки. Подберём оттенок и форму именно под вас.</p>
+    <button class="btn" data-msg="Здравствуйте! Хочу записаться в Jumagul.">Записаться онлайн</button>
+    <a class="btn line" href="#prices">Цены</a>
+    <div class="pills">
+      <span class="pill">Ежедневно 10:00–20:00</span>
+      <span class="pill">Консультация бесплатно</span>
+      <span class="pill">Запись в WhatsApp</span>
+    </div>
+  </div>
+</header>
+
+<section id="prices">
+  <div class="wrap">
+    <div class="center eyebrow rv">Услуги</div>
+    <h2 class="rv">Что мы делаем</h2>
+    <p class="sub rv">Прозрачные цены. Точную стоимость назовём на бесплатной консультации — она зависит от длины и густоты волос.</p>
+
+    <div class="menu">
+      <div class="block rv">
+        <div class="num">01</div>
+        <h3>Сложное окрашивание</h3>
+        <p class="d">Плавные переходы и чистые оттенки без желтизны.</p>
+        <div class="item"><div class="n">Airtouch<small>лёгкий естественный блонд</small></div><div class="dots"></div><div class="p">от 5000 сом</div></div>
+        <div class="item"><div class="n">Балаяж / шатуш<small>растяжка цвета</small></div><div class="dots"></div><div class="p">от 4000 сом</div></div>
+        <div class="item"><div class="n">Блонд<small>с уходом и тонированием</small></div><div class="dots"></div><div class="p">от 4500 сом</div></div>
+        <div class="item"><div class="n">Тонирование</div><div class="dots"></div><div class="p">от 1500 сом</div></div>
+        <button class="pick" data-msg="Здравствуйте! Хочу записаться на сложное окрашивание.">Записаться на окрашивание</button>
+      </div>
+
+      <div class="block rv">
+        <div class="num">02</div>
+        <h3>Стрижки</h3>
+        <p class="d">Форма, которая держится и легко укладывается дома.</p>
+        <div class="item"><div class="n">Женская<small>мытьё и укладка в подарок</small></div><div class="dots"></div><div class="p">от 800 сом</div></div>
+        <div class="item"><div class="n">Мужская</div><div class="dots"></div><div class="p">от 500 сом</div></div>
+        <div class="item"><div class="n">Детская<small>до 12 лет</small></div><div class="dots"></div><div class="p">от 400 сом</div></div>
+        <div class="item"><div class="n">Чёлка / подравнивание</div><div class="dots"></div><div class="p">200 сом</div></div>
+        <button class="pick" data-msg="Здравствуйте! Хочу записаться на стрижку.">Записаться на стрижку</button>
+      </div>
+
+      <div class="block rv">
+        <div class="num">03</div>
+        <h3>Укладки</h3>
+        <p class="d">Для работы, свидания или праздника.</p>
+        <div class="item"><div class="n">Повседневная</div><div class="dots"></div><div class="p">от 600 сом</div></div>
+        <div class="item"><div class="n">Голливудские локоны</div><div class="dots"></div><div class="p">от 900 сом</div></div>
+        <div class="item"><div class="n">Вечерняя причёска<small>свадьба, выпускной</small></div><div class="dots"></div><div class="p">от 1500 сом</div></div>
+        <div class="item"><div class="n">Выпрямление / брашинг</div><div class="dots"></div><div class="p">от 500 сом</div></div>
+        <button class="pick" data-msg="Здравствуйте! Хочу записаться на укладку.">Записаться на укладку</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="shades-wrap">
+  <div class="wrap">
+    <div class="center eyebrow rv">Оттенки</div>
+    <h2 class="rv">Выберите свой цвет</h2>
+    <p class="sub rv">Нажмите на оттенок, и мы подберём технику под ваши волосы. Можно прислать фото-вдохновение в WhatsApp.</p>
+    <div class="shades">
+      <button class="sw s1 rv" data-msg="Здравствуйте! Хочу окрашивание в тёплый блонд."><span>Тёплый блонд<small>airtouch · блонд</small></span></button>
+      <button class="sw s2 rv" data-msg="Здравствуйте! Хочу окрашивание в холодный пепельный."><span>Пепельный<small>холодные оттенки</small></span></button>
+      <button class="sw s3 rv" data-msg="Здравствуйте! Хочу окрашивание в карамельный."><span>Карамель<small>балаяж · шатуш</small></span></button>
+      <button class="sw s4 rv" data-msg="Здравствуйте! Хочу окрашивание в медный."><span>Медный<small>яркий акцент</small></span></button>
+      <button class="sw s5 rv" data-msg="Здравствуйте! Хочу окрашивание в бордовый."><span>Бордо<small>глубокий цвет</small></span></button>
+      <button class="sw s6 rv" data-msg="Здравствуйте! Хочу окрашивание в шоколад."><span>Шоколад<small>камуфляж седины</small></span></button>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="center eyebrow rv">Как это работает</div>
+    <h2 class="rv">Запись за 3 шага</h2>
+    <p class="sub rv">Без звонков и ожидания.</p>
+    <div class="steps">
+      <div class="step rv"><div class="o">1</div><b>Напишите нам</b><span>Нажмите «Записаться» и выберите услугу</span></div>
+      <div class="step rv"><div class="o">2</div><b>Согласуем время</b><span>Ответим в течение 15 минут</span></div>
+      <div class="step rv"><div class="o">3</div><b>Приходите</b><span>Мастер подберёт результат по фото</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="contact rv">
+      <div class="eyebrow">Контакты</div>
+      <h2>Ждём вас в Jumagul</h2>
+      <p>📍 г. Бишкек, ул. Примерная 25</p>
+      <p>🕒 Ежедневно 10:00–20:00</p>
+      <p>📞 +996 700 00 00 00</p>
+      <button class="btn" data-msg="Здравств��йте! Хочу записаться в Jumagul.">Написать в WhatsApp</button>
+    </div>
+  </div>
+</section>
+
+<footer>© Jumagul Beauty Salon. Все права защищены.</footer>
+
+<a class="fab" href="#" data-msg="Здравствуйте! Хочу записаться в Jumagul.">💬 Записаться</a>
+
+<script>
+// Замените номер на реальный (формат без + и пробелов)
+const PHONE = "996700000000";
+document.querySelectorAll('[data-msg]').forEach(el=>{
+  el.addEventListener('click',e=>{
+    e.preventDefault();
+    window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(el.dataset.msg),"_blank");
+  });
+});
+// плавное появление блоков
+const io = new IntersectionObserver((es)=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
